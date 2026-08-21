@@ -70,7 +70,7 @@ export default function ServicesSection() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="glass p-8 rounded-2xl group hover:-translate-y-2 transition-transform duration-300 relative overflow-hidden"
+              className="glass p-8 rounded-2xl group hover:-translate-y-2 hover:shadow-2xl hover:shadow-primary-500/10 transition-all duration-300 relative overflow-hidden"
             >
               {/* Hover effect gradient */}
               <div className="absolute inset-0 bg-gradient-to-br from-primary-500/5 to-accent/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>

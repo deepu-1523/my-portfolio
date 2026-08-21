@@ -13,6 +13,7 @@ import ContactSection from '@/components/sections/ContactSection';
 export default function Home() {
   return (
     <>
+
       <Navbar />
       <main className="flex-grow">
         <HeroSection />
@@ -24,7 +25,9 @@ export default function Home() {
         <TestimonialsSection />
         <StatisticsSection />
         <ContactSection />
+
       </main>
+
       <Footer />
     </>
   );

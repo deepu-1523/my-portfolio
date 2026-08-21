@@ -32,14 +32,13 @@ export default function Navbar() {
 
   return (
     <header
-      className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-        isScrolled ? 'glass py-4 shadow-lg' : 'bg-transparent py-6'
-      }`}
+      className={`fixed top-0 w-full z-50 transition-all duration-300 ${isScrolled ? 'bg-background/80 py-4 shadow-lg backdrop-blur-xl' : 'bg-transparent py-6'
+        }`}
     >
       <div className="container mx-auto px-4 md:px-8 flex justify-between items-center">
         {/* Logo */}
         <Link href="#home" className="text-2xl font-bold font-heading text-gradient">
-          DC.
+          DC..
         </Link>
 
         {/* Desktop Nav */}
@@ -48,7 +47,7 @@ export default function Navbar() {
             <Link
               key={link.name}
               href={link.href}
-              className="text-foreground/80 hover:text-primary-500 transition-colors font-medium"
+              className="text-foreground/80 hover:text-primary-500 transition-colors font-medium relative after:absolute after:left-0 after:-bottom-1 after:h-0.5 after:w-0 after:bg-primary-500 after:transition-all after:duration-300 hover:after:w-full"
             >
               {link.name}
             </Link>
@@ -91,7 +90,7 @@ export default function Navbar() {
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -20 }}
-          className="absolute top-full left-0 w-full glass shadow-xl py-4 flex flex-col items-center space-y-4 md:hidden"
+          className="absolute top-full left-0 w-full bg-background shadow-xl py-4 flex flex-col items-center space-y-4 md:hidden"
         >
           {NAV_LINKS.map((link) => (
             <Link

@@ -2,10 +2,10 @@
 
 import { motion } from 'framer-motion';
 import SectionHeading from '../ui/SectionHeading';
-import { 
+import {
   FaHtml5, FaCss3Alt, FaJs, FaReact, FaNodeJs, FaBootstrap, FaGitAlt, FaGithub
 } from 'react-icons/fa';
-import { 
+import {
   SiTypescript, SiNextdotjs, SiTailwindcss, SiExpress, SiJsonwebtokens, SiSocketdotio, SiMongodb, SiMongoose, SiMysql, SiFirebase, SiPostman, SiVercel, SiNetlify
 } from 'react-icons/si';
 import { VscVscode } from 'react-icons/vsc';
@@ -32,7 +32,7 @@ const SKILL_CATEGORIES = [
       { name: 'REST API', icon: <div className="text-primary-500 font-bold">API</div> },
       { name: 'JWT Auth', icon: <SiJsonwebtokens className="text-[#000000] dark:text-white" /> },
       { name: 'Multer', icon: <div className="text-accent font-bold">M</div> },
-      { name: 'Socket.io', icon: <SiSocketdotio className="text-foreground" /> },
+
     ]
   },
   {
@@ -41,7 +41,7 @@ const SKILL_CATEGORIES = [
       { name: 'MongoDB', icon: <SiMongodb className="text-[#47A248]" /> },
       { name: 'Mongoose', icon: <SiMongoose className="text-[#880000]" /> },
       { name: 'MySQL', icon: <SiMysql className="text-[#4479A1]" /> },
-      { name: 'Firebase', icon: <SiFirebase className="text-[#FFCA28]" /> },
+
     ]
   },
   {
@@ -58,12 +58,27 @@ const SKILL_CATEGORIES = [
 ];
 
 export default function SkillsSection() {
+  const containerVariants = {
+    hidden: { opacity: 0 },
+    show: {
+      opacity: 1,
+      transition: {
+        staggerChildren: 0.1
+      }
+    }
+  };
+
+  const itemVariants = {
+    hidden: { opacity: 0, y: 20, scale: 0.8 },
+    show: { opacity: 1, y: 0, scale: 1, transition: { type: 'spring' as const, stiffness: 100 } }
+  };
+
   return (
     <section id="skills" className="py-20 bg-foreground/[0.02]">
       <div className="container mx-auto px-4 md:px-8">
-        <SectionHeading 
-          title="My Skills" 
-          subtitle="A comprehensive list of technologies and tools I work with to build robust applications." 
+        <SectionHeading
+          title="My Skills"
+          subtitle="A comprehensive list of technologies and tools I work with to build robust applications."
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mt-12">
@@ -79,18 +94,26 @@ export default function SkillsSection() {
               <h3 className="text-2xl font-heading font-semibold mb-6 text-gradient inline-block">
                 {category.title}
               </h3>
-              
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-4">
+
+              <motion.div
+                className="grid grid-cols-2 sm:grid-cols-3 gap-4"
+                variants={containerVariants}
+                initial="hidden"
+                whileInView="show"
+                viewport={{ once: true, margin: "-50px" }}
+              >
                 {category.skills.map((skill) => (
-                  <div 
-                    key={skill.name} 
-                    className="flex flex-col items-center justify-center p-4 rounded-xl hover:bg-foreground/5 transition-all transform hover:scale-105 border border-transparent hover:border-foreground/10 cursor-pointer"
+                  <motion.div
+                    variants={itemVariants}
+                    key={skill.name}
+                    whileHover={{ scale: 1.1, rotate: [0, -5, 5, 0], transition: { duration: 0.3 } }}
+                    className="flex flex-col items-center justify-center p-4 rounded-xl hover:bg-foreground/5 border border-transparent hover:border-foreground/10 cursor-pointer shadow-sm hover:shadow-md"
                   >
                     <div className="text-4xl mb-3">{skill.icon}</div>
                     <span className="text-sm font-medium text-foreground/80 text-center">{skill.name}</span>
-                  </div>
+                  </motion.div>
                 ))}
-              </div>
+              </motion.div>
             </motion.div>
           ))}
         </div>

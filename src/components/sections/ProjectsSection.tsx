@@ -93,7 +93,8 @@ export default function ProjectsSection() {
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.9 }}
                 transition={{ duration: 0.3 }}
-                className="glass rounded-2xl overflow-hidden group border border-foreground/5 hover:border-primary-500/30 transition-colors"
+                whileHover={{ y: -10, scale: 1.02, rotateX: 2, rotateY: -2, transition: { duration: 0.3 } }}
+                className="glass rounded-2xl overflow-hidden group border border-foreground/5 hover:border-primary-500/30 transition-colors shadow-lg hover:shadow-2xl hover:shadow-primary-500/10"
               >
                 {/* Image Container */}
                 <div className="relative h-64 overflow-hidden">

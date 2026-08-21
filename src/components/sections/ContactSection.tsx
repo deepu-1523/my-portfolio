@@ -49,15 +49,15 @@ export default function ContactSection() {
   return (
     <section id="contact" className="py-20">
       <div className="container mx-auto px-4 md:px-8">
-        <SectionHeading 
-          title="Get In Touch" 
-          subtitle="Have a project in mind or just want to say hi? Feel free to reach out!" 
+        <SectionHeading
+          title="Get In Touch"
+          subtitle="Have a project in mind or just want to say hi? Feel free to reach out!"
         />
 
         <div className="flex flex-col lg:flex-row gap-12 mt-12 max-w-6xl mx-auto">
-          
+
           {/* Contact Info */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
@@ -71,7 +71,7 @@ export default function ContactSection() {
               <div>
                 <h4 className="text-lg font-bold font-heading mb-1">Email</h4>
                 <a href="mailto:your.email@example.com" className="text-foreground/70 hover:text-primary-500 transition-colors">
-                  your.email@example.com
+                  Chaurasiyad678@gmail.com
                 </a>
               </div>
             </div>
@@ -83,7 +83,7 @@ export default function ContactSection() {
               <div>
                 <h4 className="text-lg font-bold font-heading mb-1">Phone</h4>
                 <a href="tel:+1234567890" className="text-foreground/70 hover:text-primary-500 transition-colors">
-                  +1 (234) 567-890
+                  +91 8052290222
                 </a>
               </div>
             </div>
@@ -95,24 +95,24 @@ export default function ContactSection() {
               <div>
                 <h4 className="text-lg font-bold font-heading mb-1">Location</h4>
                 <p className="text-foreground/70">
-                  New York, USA (Available Worldwide)
+                  Gomti Nagar Lucknow UP (India)
                 </p>
               </div>
             </div>
-            
+
             {/* Social Links Mini */}
             <div className="flex gap-4 pt-4">
-              <a href="#" className="w-12 h-12 glass rounded-full flex items-center justify-center text-foreground hover:bg-primary-500 hover:text-white transition-all transform hover:-translate-y-1">
+              <a href="https://github.com/deepu-1523" className="w-12 h-12 glass rounded-full flex items-center justify-center text-foreground hover:bg-primary-500 hover:text-white transition-all transform hover:-translate-y-1">
                 <FaGithub size={20} />
               </a>
-              <a href="#" className="w-12 h-12 glass rounded-full flex items-center justify-center text-foreground hover:bg-primary-500 hover:text-white transition-all transform hover:-translate-y-1">
+              <a href="http://linkdin.com/Deepu chaurasiya-527444244/" className="w-12 h-12 glass rounded-full flex items-center justify-center text-foreground hover:bg-primary-500 hover:text-white transition-all transform hover:-translate-y-1">
                 <FaLinkedin size={20} />
               </a>
             </div>
           </motion.div>
 
           {/* Contact Form */}
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, x: 30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
@@ -120,13 +120,13 @@ export default function ContactSection() {
             className="w-full lg:w-2/3 glass p-8 rounded-2xl"
           >
             <h3 className="text-2xl font-bold font-heading mb-6">Send Me a Message</h3>
-            
+
             {status === 'success' && (
               <div className="mb-6 p-4 bg-green-500/10 border border-green-500/20 text-green-600 rounded-xl">
                 Thank you! Your message has been sent successfully. I'll get back to you soon.
               </div>
             )}
-            
+
             {status === 'error' && (
               <div className="mb-6 p-4 bg-red-500/10 border border-red-500/20 text-red-600 rounded-xl">
                 {errorMessage}
@@ -162,7 +162,7 @@ export default function ContactSection() {
                   />
                 </div>
               </div>
-              
+
               <div>
                 <label htmlFor="subject" className="block text-sm font-medium text-foreground/80 mb-2">Subject</label>
                 <input

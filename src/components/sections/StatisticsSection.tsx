@@ -5,10 +5,10 @@ import { useEffect, useState } from 'react';
 import { useInView } from 'react-intersection-observer';
 
 const STATS = [
-  { label: 'Projects Completed', value: 25, suffix: '+' },
-  { label: 'Happy Clients', value: 15, suffix: '+' },
-  { label: 'Technologies Learned', value: 20, suffix: '+' },
-  { label: 'GitHub Contributions', value: 1200, suffix: '+' }
+  { label: 'Projects Completed', value: 5, suffix: '+' },
+  { label: 'Happy Clients', value: 4, suffix: '+' },
+  { label: 'Technologies Learned', value: 12, suffix: '+' },
+  { label: 'GitHub Contributions', value: 25, suffix: '+' }
 ];
 
 const Counter = ({ target, duration = 2 }: { target: number, duration?: number }) => {
@@ -19,7 +19,7 @@ const Counter = ({ target, duration = 2 }: { target: number, duration?: number }
     if (inView) {
       let start = 0;
       const increment = target / (duration * 60); // Assuming 60fps
-      
+
       const timer = setInterval(() => {
         start += increment;
         if (start >= target) {
@@ -41,7 +41,7 @@ export default function StatisticsSection() {
   return (
     <section className="py-20 relative bg-gradient-to-r from-primary-900/20 to-accent/20">
       <div className="absolute inset-0 bg-background/80 backdrop-blur-sm z-0"></div>
-      
+
       <div className="container mx-auto px-4 md:px-8 relative z-10">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
           {STATS.map((stat, index) => (
