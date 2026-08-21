@@ -93,24 +93,24 @@ export default function HeroSection() {
                 href="/resume.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2 rounded-full border border-foreground/10 bg-white/70 px-8 py-3 font-medium text-foreground backdrop-blur-sm transition-all hover:-translate-y-1 hover:bg-foreground/5 dark:bg-slate-950/40"
+                className="flex items-center gap-2 rounded-full border border-foreground/10 glass px-8 py-3 font-medium text-foreground transition-all hover:-translate-y-1 hover:border-primary-500/40"
               >
                 <FaDownload /> Download Resume
               </a>
             </div>
 
             <div className="mb-8 flex flex-wrap justify-center gap-3 md:justify-start">
-              <div className="rounded-2xl border border-foreground/10 bg-white/70 px-4 py-3 text-sm shadow-sm backdrop-blur dark:bg-slate-950/40">
+              <div className="rounded-2xl border border-foreground/10 glass px-4 py-3 text-sm shadow-sm">
                 <div className="mb-1 flex items-center gap-2 font-semibold text-foreground">
                   <FaCode className="text-primary-500" /> Frontend Focus
                 </div>
-                <p className="text-foreground/60">React, Next.js, Tailwind</p>
+                <p className="text-foreground/70">React, Next.js, Tailwind</p>
               </div>
-              <div className="rounded-2xl border border-foreground/10 bg-white/70 px-4 py-3 text-sm shadow-sm backdrop-blur dark:bg-slate-950/40">
+              <div className="rounded-2xl border border-foreground/10 glass px-4 py-3 text-sm shadow-sm">
                 <div className="mb-1 flex items-center gap-2 font-semibold text-foreground">
                   <FaServer className="text-accent" /> Backend Strength
                 </div>
-                <p className="text-foreground/60">Node.js, Express, MongoDB</p>
+                <p className="text-foreground/70">Node.js, Express, MongoDB</p>
               </div>
             </div>
 
@@ -141,13 +141,13 @@ export default function HeroSection() {
               <div className="absolute inset-2 flex items-center justify-center overflow-hidden rounded-full border-4 border-background bg-background shadow-[0_20px_60px_rgba(59,130,246,0.25)]">
                 <img src="Deepu.png" alt="Deepu Chaurasiya" className="h-full w-full object-cover" />
               </div>
-              <div className="absolute -left-2 top-10 rounded-full border border-primary-500/20 bg-white/80 px-3 py-2 text-sm font-medium shadow-lg backdrop-blur dark:bg-slate-950/70">
+              <div className="absolute -left-2 top-10 rounded-full border border-primary-500/20 glass px-3 py-2 text-sm font-semibold text-foreground shadow-lg">
                 Next.js
               </div>
-              <div className="absolute bottom-6 right-0 rounded-full border border-accent/20 bg-white/80 px-3 py-2 text-sm font-medium shadow-lg backdrop-blur dark:bg-slate-950/70">
+              <div className="absolute bottom-6 right-0 rounded-full border border-accent/20 glass px-3 py-2 text-sm font-semibold text-foreground shadow-lg">
                 MERN
               </div>
-              <div className="absolute bottom-16 left-4 rounded-full border border-foreground/10 bg-white/80 px-3 py-2 text-sm font-medium shadow-lg backdrop-blur dark:bg-slate-950/70">
+              <div className="absolute bottom-16 left-4 rounded-full border border-foreground/10 glass px-3 py-2 text-sm font-semibold text-foreground shadow-lg">
                 UI/UX
               </div>
             </div>

@@ -34,21 +34,21 @@ export default function AboutSection() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6 }}
-            className="rounded-[2rem] border border-foreground/10 bg-white/70 p-8 shadow-[0_20px_60px_rgba(15,23,42,0.08)] backdrop-blur dark:bg-slate-950/40"
+            className="rounded-[2rem] glass p-8 shadow-xl transition-all border border-foreground/10 hover:border-primary-500/30"
           >
             <div className="mb-4 inline-flex items-center rounded-full border border-primary-500/20 bg-primary-500/10 px-3 py-1 text-sm font-medium text-primary-600 dark:text-primary-400">
               <FaRocket className="mr-2" /> Passionate builder
             </div>
-            <h3 className="mb-4 font-heading text-2xl font-semibold">
+            <h3 className="mb-4 font-heading text-2xl font-bold text-foreground">
               Turning ideas into polished digital experiences
             </h3>
-            <p className="mb-6 leading-relaxed text-foreground/70">
+            <p className="mb-6 leading-relaxed text-foreground/80">
               I&apos;m a dedicated MERN stack developer who enjoys building scalable applications with smooth user flows, responsive interfaces, and performant architecture.
             </p>
-            <p className="mb-6 leading-relaxed text-foreground/70">
+            <p className="mb-6 leading-relaxed text-foreground/80">
               My focus is on creating products that feel premium from the first click through the last interaction, while staying practical and maintainable.
             </p>
-            <p className="border-l-4 border-primary-500 pl-4 italic text-foreground/80">
+            <p className="border-l-4 border-primary-500 pl-4 italic font-medium text-foreground/90">
               “Building the future of the web, one thoughtful experience at a time.”
             </p>
           </motion.div>
@@ -63,22 +63,22 @@ export default function AboutSection() {
             {highlights.map((item) => {
               const Icon = item.icon;
               return (
-                <div key={item.title} className="group rounded-[1.5rem] border border-foreground/10 bg-white/70 p-6 shadow-sm backdrop-blur transition-all hover:-translate-y-1 hover:shadow-xl dark:bg-slate-950/40">
+                <div key={item.title} className="group rounded-[1.5rem] glass p-6 shadow-sm transition-all hover:-translate-y-1 hover:shadow-xl border border-foreground/10 hover:border-primary-500/30">
                   <div className={`mb-4 flex h-12 w-12 items-center justify-center rounded-xl ${item.accent}`}>
                     <Icon size={24} />
                   </div>
-                  <h4 className="mb-2 text-lg font-semibold">{item.title}</h4>
-                  <p className="text-sm text-foreground/60">{item.text}</p>
+                  <h4 className="mb-2 text-lg font-bold text-foreground">{item.title}</h4>
+                  <p className="text-sm text-foreground/75 leading-relaxed">{item.text}</p>
                 </div>
               );
             })}
 
-            <div className="rounded-[1.5rem] border border-foreground/10 bg-gradient-to-br from-primary-500/10 via-sky-500/5 to-accent/10 p-6 shadow-sm transition-all hover:-translate-y-1 hover:shadow-xl">
-              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-green-500/10 text-green-500">
+            <div className="rounded-[1.5rem] glass bg-gradient-to-br from-primary-500/10 via-sky-500/5 to-accent/10 p-6 shadow-sm transition-all hover:-translate-y-1 hover:shadow-xl border border-foreground/10 hover:border-primary-500/30">
+              <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-emerald-500/10 text-emerald-500 dark:text-emerald-400">
                 <FaCode size={24} />
               </div>
-              <h4 className="mb-2 text-lg font-semibold">My Approach</h4>
-              <p className="text-sm text-foreground/60">
+              <h4 className="mb-2 text-lg font-bold text-foreground">My Approach</h4>
+              <p className="text-sm text-foreground/75 leading-relaxed">
                 Clean code, responsive design, and thoughtful UX are the foundation of everything I build.
               </p>
             </div>
